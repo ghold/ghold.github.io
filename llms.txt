@@ -1,0 +1,13 @@
+# Ghold
+
+> 软件工程师，独立开发者。我用 AI Agent 整理工作记录，也让它帮我控制家里的设备。
+
+## 私有项目案例
+
+- [Agent Panel](https://ghold.net/projects/agent-panel.md): 我为自己搭建的 AI 工作台，把日常记录、知识管理和设备控制接入同一个对话入口。
+- [Daily Record](https://ghold.net/projects/daily-record.md): 把窗口活动、编程会话和浏览记录放到同一条时间线上。
+- [IoT Dashboard](https://ghold.net/projects/iot-dashboard.md): 在模拟设备上演练故障，再用同一套工具控制家里的设备。
+- [Note Keeper](https://ghold.net/projects/note-keeper.md): 离线时照常写，联网后自动同步。用记得的几个词找回原文。
+- [Task Manager](https://ghold.net/projects/task-manager.md): 集中查看任务和 Bug，在写入禅道前逐项确认。
+- [Energy Monitor](https://ghold.net/projects/energy-monitor.md): 在同一个看板里查看园区水、电、气指标，修正异常数据。
+- [E7 Equipment](https://ghold.net/projects/e7-equipment.md): 用可编辑的规则批量评估《第七史诗》装备，比较副属性收益。
